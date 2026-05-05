@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h2>📝 𝓣𝓸-𝓭𝓸 𝓵𝓲𝓼𝓽 💻</h2>
+
+        <!-- input section -->
+        <div class="input_section">
+            <input type="text" id="taskInput" placeholder = "Add a task...">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <p id ="errorMsg" class = "errorMsg">  </p>
+
+        <!-- filter section -->
+        <div class="filters_btn">
+            <button id="allBtn">All</button>
+            <button id="pendingBtn">Pending</button>
+            <button id="doneBtn">Done</button>
+        </div>
+
+        <!-- task list (Empty - js will fill) -->
+        <ul id="taskList">  </ul>
+    </div>
+
+    <script src="index.js"> </script>
+    
+</body>
+</html>

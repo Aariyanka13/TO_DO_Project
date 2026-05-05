@@ -1,0 +1,100 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #3f00975a;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container{
+    background: #fff;
+    width: 350px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px;
+    overflow-y : auto;
+}
+h2{
+    text-align: center;
+}
+.input_section{
+    display: flex;
+    gap: 10px;
+}
+.input_section input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #969393;
+}
+.input_section button{
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #64005a;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+.errorMsg{
+    color: red;
+    font-size: 14px;
+    text-align: center;
+}
+.filters_btn{
+    margin: 5px 0;
+    text-align: center;
+}
+.filters_btn button{
+    margin: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 8px;
+    background: #f8bef2;
+    cursor: pointer;
+}
+.filters_btn button:hover{
+    background: #64005a;
+    color: white;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    cursor: pointer;
+}
+li{
+    background: #f9eaf7;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+}
+/* Javascript runtime style part */
+ .completed{
+    color: green;
+    background: #e6ffe6;
+    border-left: 5px solid green;
+    cursor: pointer;
+ }
+.completed span{
+    text-decoration: line-through;
+}
+
+li span {
+  flex: 1;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.delete-btn{
+    background: red;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
